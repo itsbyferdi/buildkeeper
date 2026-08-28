@@ -1,6 +1,6 @@
-# Engineering Agent
+# Buildkeeper
 
-Engineering Agent is a product-agnostic control plane for supervised AI software development.
+Buildkeeper is a product-agnostic control plane for supervised AI software development.
 
 It is intended to help people describe bounded engineering work in plain language, let an AI worker prepare and verify a proposed change, and keep consequential decisions under human control.
 

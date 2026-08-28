@@ -1,4 +1,4 @@
-# Engineering Agent repository rules
+# Buildkeeper repository rules
 
 These rules apply to people and agents that work in this repository.
 
@@ -35,7 +35,7 @@ Use `Thing: message`.
 Example:
 
 ```text
-Repository: initialize Engineering Agent
+Repository: initialize Buildkeeper
 ```
 
 Use simple English in the commit body and pull request body. Explain why the change is necessary.
