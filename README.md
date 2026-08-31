@@ -6,7 +6,17 @@ It is intended to help people describe bounded engineering work in plain languag
 
 ## Status
 
-This project is in the architecture and discovery phase. It is designed for different software products, repositories, and engineering workflows.
+This project is in early development. It is designed for different software products, repositories, and engineering workflows.
+
+## Development
+
+Buildkeeper requires Rust 1.85 or newer.
+
+```sh
+cargo run
+cargo test
+cargo clippy --all-targets --all-features -- -D warnings
+```
 
 ## Initial principles
 
